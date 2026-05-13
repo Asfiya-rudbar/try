@@ -1,0 +1,121 @@
+body {
+    text-align: center;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 200;
+}
+
+table{
+    padding: 0 2.8rem;
+    align-items: center;
+}
+
+td {
+    width: 1vw;
+    height: 1vh;
+    border: 1px hidden;
+    text-align: center;
+    color: white;
+    padding: 0 5px;
+    font-size: 10px;
+}
+
+td:hover {
+    border-radius: 3px;
+    -ms-transform: scale(1.5); /* IE 9 */
+    -webkit-transform: scale(1.5); /* Safari 3-8 */
+    transform: scale(1.5); 
+    cursor: pointer;
+  }
+
+b{
+    font-size: 1.1rem;
+}
+
+
+._deadSpace {
+    border: none;
+}
+
+._header {
+  
+    padding: 5px;
+   
+}
+
+h1{
+    color: #2d5065;
+}
+
+
+.hydrogen {
+       background-color: #1ca885;
+}
+
+
+._alkali_metals {
+    background-color: #ffdd00;
+}
+
+._alkaline_earth_metals {
+    background-color:  #fb9907;
+}
+
+._lanthanoids {
+    background-color: #ec1919;
+}
+
+._actinoids {
+    background-color: rgb(82, 184, 28);
+}
+
+._transition_metals {
+    background-color: rgba(66, 79, 195, 0.904);
+}
+
+._post_transition_metals {
+    background-color: #000;
+}
+
+._metalloids {
+    background-color: rgba(130, 122, 122, 0.838);
+}
+
+._reactive_nonmetals {
+    background-color: #4aa6db;
+}
+
+._noble_gases {
+    background-color: rgba(110, 41, 199, 0.938);
+}
+
+._unknown {
+    background-color: black;
+}
+
+.gas1{
+    background-color: #fc0000 ;
+}
+
+/* .text_color_solid {
+    color: black;
+}
+
+.text_color_liquid {
+    color: blue;
+}
+
+.text_color_gas {
+    color: red;
+}
+
+.text_color_unknown {
+    color: white;
+} */
+
+ 
+
+
+
+
+
